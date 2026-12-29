@@ -1,6 +1,6 @@
 # Supervised Learning From Scratch
 
-KNN and a single-neuron classifier on the Pima Indians Diabetes dataset, using Python and NumPy.
+KNN and a single-neuron classifier on the [Pima Indians Diabetes dataset](https://www.kaggle.com/datasets/kumargh/pimaindiansdiabetescsv), using Python and NumPy.
 Scikit-learn is used only for data splitting.
 
 ## Structure
