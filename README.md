@@ -6,7 +6,7 @@ Scikit-learn is used only for data splitting.
 ## Structure
 - `data/diabetes.csv`: the dataset (768 rows)
 - `notebooks/`: run in order, 01 to 04
-- `src/`: preprocessing, KNN, linear classifier, evaluation
+- `src/supervised_learning_from_scratch/`: preprocessing, KNN, linear classifier, evaluation
 - `results/experiment_results.csv`: all experiments (the `experiment` column says which)
 - `results/plots/`: saved figures
 
